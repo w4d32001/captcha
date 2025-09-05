@@ -1,0 +1,10 @@
+tensorflow
+numpy
+matplotlib
+tensorflow_datasets
+scikit-learn
+opencv-python
+pillow
+keras
+flask
+flask-cors

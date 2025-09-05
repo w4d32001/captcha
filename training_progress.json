@@ -1,0 +1,11 @@
+{
+  "session_count": 2,
+  "difficulty_level": 3,
+  "best_accuracy": 1.0,
+  "training_history": [],
+  "last_performance": [
+    1.0,
+    0.85
+  ],
+  "adaptation_threshold": 0.8099999999999999
+}
